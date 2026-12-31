@@ -7,3 +7,12 @@ https://www.zeng.dev/post/2023-http-range-and-play-mp4-in-browser/
 Javascript Interview Questions ( Objects ) - Output Based, Destructuring, Object Referencing, etc
 https://www.youtube.com/watch?v=XnFIX3c7xoI
 
+************
+31-12-2026
+************
+
+introduction to LLM=======
+https://youtu.be/XhR8UHvOExo?si=MP_BxNdpvZYz29e1
+
+https://youtu.be/n8mZZiBBqFU?si=rQPapLn0p4VG3hOJ
+
